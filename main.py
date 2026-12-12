@@ -17,6 +17,8 @@ MASK = (1 << 17) - 1
 
 def solve(data):
     nums = list(map(int, data.split()))
+    if not nums:
+        return []
     n, m, q = nums[0], nums[1], nums[2]
     adj = [[] for _ in range(n)]
     maxw = 0
